@@ -5,7 +5,8 @@ This document describes the YAML schema for defining naming conventions, referre
 A few things worth noting before diving into the spec:
 
 - Required fields are denoted with an asterisk (*). 
-- When making or modifying a scheme, I encourage using the "Validate Scheme" button in the Settings tab of The Last Renamer to ensure it can be loaded properly. 
+- When making or modifying a scheme, I encourage using the "Validate Scheme" button in the Settings tab of The Last Renamer to ensure it can be loaded properly.
+- The parser is kind of picky about comments. If you add comments to your YAML file, I encourage only using in-line comments at the end of a line. I also recommend avoiding all special characters inside of your comment (after the hashtag, of course: `# a useful comment`).
 
 ## Root
 
