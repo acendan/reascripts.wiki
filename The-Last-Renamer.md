@@ -30,17 +30,17 @@ The `fields` property is an array of field definitions. Each field can have the 
 - **fields**: An array of nested field definitions (used for conditional fields). I strongly encourage only using nested fields when the top-level field is a dropdown.
 - **id**: This is primarily used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. For example, if a nested field has `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`.
 
-### Value
+## Value
 
 As mentioned above, the **value** for each field determines the type of input the user will see. 
 
-#### String - Text Inputs
+### String - Text Inputs
 
 If **value** is a string, like `value: "Hello World"`, then the field will be presented as a text input box.
 
 The string used will serve as the _placeholder_ text in that field when users open The Last Renamer.
 
-#### Array of Strings - Dropdowns
+### Array of Strings - Dropdowns
 
 If **value** is an array of strings, like `value: [Phones, Computers, Cameras]`, then the field will be presented as a dropdown. 
 
@@ -50,7 +50,7 @@ In addition to the normal **field** criteria, dropdowns also have:
 
 - **short**: An array of strings (typically used for shorthand or abbreviations) to replace the selected dropdown with in the resulting filename.
 
-#### Integers - Enumeration
+### Integers - Enumeration
 
 If **value** is an integer, like `value: 1`, then the field will be used for enumeration. This means that for each target being processed, the number will increment upwards from the current value. I can't see a reason to start incrementation with something other than 1, but if you really want to start counting from 1000, be my guest.
 
@@ -59,7 +59,7 @@ In addition to the normal **field** criteria, enumerations also have:
 - **zeroes**: The number of leading zeroes to pad at the start of your enumeration. For example, `zeroes: 1` means the 7th item would have "07" in the name. 
 - **singles**: If present and set to **true**, this enforces adding an enumeration (i.e. "01") to naming targets, even when it is the _only_ thing being processed. By default (or absent), enumeration is skipped on standalone targets.
 
-#### Boolean - Toggles/Checkboxes
+### Boolean - Toggles/Checkboxes
 
 If **value** is a boolean, like `value: true`, then the field will be used for a toggle/checkbox.
 
