@@ -28,7 +28,7 @@ The `fields` property is an array of field definitions. Each field can have the 
 - **skip**: If present and set to **true**, then this field will have no impact on the resulting name. This is primarily useful when making nested, interdependent fields (see below).
 - **separator**: If present and set to a string, then this will override the default separator defined at the root level of your scheme.
 - **fields**: An array of nested field definitions (used for conditional fields). I strongly encourage only using nested fields when the top-level field is a dropdown.
-- **id**: This is primarily used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. For example, if a nested field has `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`.
+- **id**: This is primarily used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. If a nested field uses a string like `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`. If a nested field uses a table of strings, like `id: [Cars, Trucks, Motorcyles]`, then it will show up if the parent dropdown is set to any of the ids listed.
 
 ## Value
 
