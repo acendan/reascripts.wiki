@@ -8,6 +8,8 @@ A few things worth noting before diving into the spec:
 - When making or modifying a scheme, I encourage using the "Validate Scheme" button in the Settings tab of The Last Renamer to ensure it can be loaded properly.
 - The parser is kind of picky about comments. If you add comments to your YAML file, I encourage only using in-line comments at the end of a line. Avoid placing comments on their own new line if possible. I also recommend avoiding all special characters inside of your comment. `# a useful comment`
 
+If you have never worked with YAML before, [I strongly recommend watching this video](https://www.youtube.com/watch?v=BEki_rsWu4E) for a brief rundown on the terminology and general usage before diving in!
+
 ## Root
 
 At the root level of your scheme (i.e. at the very top, without indentation), there are:
@@ -19,7 +21,7 @@ At the root level of your scheme (i.e. at the very top, without indentation), th
 
 ## Fields
 
-The `fields` property is an array of field definitions. Each field can have the following properties:
+The `fields` property is a list of field definitions. Each field can have the following properties:
 
 - **field***: The name of the field.
 - **value***: The type of data used for **value** defines the **type** of input, whether that's a dropdown, text input, checkbox, or enumeration. See "Value" section below for more information.
@@ -28,7 +30,7 @@ The `fields` property is an array of field definitions. Each field can have the 
 - **required**: If present and set to **true**, then this field is marked as required in the form (with a red asterisk). Fields are not required by default.
 - **skip**: If present and set to **true**, then this field will have no impact on the resulting name. This is primarily useful when making nested, interdependent fields (see below).
 - **separator**: If present and set to a string, then this will override the default separator defined at the root level of your scheme.
-- **fields**: An array of nested field definitions (used for conditional fields). I strongly encourage only using nested fields when the top-level field is a dropdown.
+- **fields**: An list of nested field definitions (used for conditional fields). I strongly encourage only using nested fields when the top-level field is a dropdown.
 - **id**: This is primarily used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. If a nested field uses a string like `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`. If a nested field uses a table of strings, like `id: [Cars, Trucks, Motorcyles]`, then it will show up if the parent dropdown is set to _any_ of the ids listed.
 
 ## Value
