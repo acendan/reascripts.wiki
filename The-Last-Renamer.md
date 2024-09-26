@@ -46,6 +46,10 @@ If **value** is an array of strings, like `value: [Phones, Computers, Cameras]`,
 
 As mentioned in the nested **fields** definition above, dropdowns are also very powerful when creating interdependent fields. Refer to the example scheme files for reference.
 
+In addition to the normal **field** criteria, dropdowns also have:
+
+- **short**: An array of strings (typically used for shorthand or abbreviations) to replace the selected dropdown with in the resulting filename.
+
 #### Integers - Enumeration
 
 If **value** is an integer, like `value: 1`, then the field will be used for enumeration. This means that for each target being processed, the number will increment upwards from the current value. I can't see a reason to start incrementation with something other than 1, but if you really want to start counting from 1000, be my guest.
