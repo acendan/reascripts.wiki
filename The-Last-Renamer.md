@@ -43,7 +43,11 @@ As mentioned above, the `value` for each field determines the type of input the 
 
 If `value` is a string, like `value: "Hello World"`, then the field will be presented as a text input box.
 
-The string used will serve as the _placeholder_ text in that field when users open The Last Renamer.
+The string used will serve as the default text in that field when users open The Last Renamer. If you don't want a default string, then `value: ""` will start out blank. I recommend pairing this with a placeholder `hint`, see below.
+
+In addition to the normal `field` criteria, dropdowns also have:
+
+- `hint`: A greyed-out placeholder string used when this field has been cleared out.
 
 ### Array of Strings - Dropdowns
 
