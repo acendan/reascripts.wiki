@@ -15,8 +15,10 @@ If you have never worked with YAML before, [I strongly recommend watching this v
 At the root level of your scheme (i.e. at the very top, without indentation), there are:
 
 - `title`*: The title of the naming convention.
-- `separator`*: The character used to separate fields of the name.
-- `illegal`: A list of characters that are not allowed in the name. If absent, a basic list of illegal characters is used.
+- `separator`*: The **character** used to separate fields of the name.
+- `illegal`: An optional **list of characters** that are not allowed in the name. If absent, a basic list of illegal characters is used.
+- `find`: An optional **list of characters** to find in the generated name. Requires an accompanying `replace`.
+- `replace`: An optional **character** used to replace the character(s) in the `find` list. Requires an  accompanying `find`.
 - `fields`*: The unique parts of a name that, together, define a scheme.
 
 ## Fields
