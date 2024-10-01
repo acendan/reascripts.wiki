@@ -1,4 +1,10 @@
-# The Last Renamer - Naming Convention Schemes
+# The Last Renamer - Documentation
+
+## Toolbar Icon ![toolbar_square_lastrenamer_icon](https://github.com/user-attachments/assets/35e926cd-3525-4179-ac74-5b16cc62cdaa)
+
+Oh and one more thing... Stephen Schappler put together a nice little toolbar for The Last Renamer! Download it here if you're interested: [LastRenamerToolbarIcon.zip](https://github.com/user-attachments/files/17199235/LastRenamerToolbarIcon.zip)
+
+# Naming Convention Schemes
 
 This document describes the YAML schema for defining naming conventions, referred to as a **scheme**. 
 
@@ -76,7 +82,3 @@ In addition to the normal `field` criteria, toggles can also have:
 
 - `btrue`*: The value to use if the field is true. For example, `btrue: "lp"` could add "lp" to looping sounds.
 - `bfalse`*: The value to use if the field is false. For example, `bfalse: ""` could skip adding anything to non-looping sounds.
-
-## Toolbar Icon ![toolbar_square_lastrenamer_icon](https://github.com/user-attachments/assets/35e926cd-3525-4179-ac74-5b16cc62cdaa)
-
-Oh and one more thing... Stephen Schappler put together a nice little toolbar for The Last Renamer! Download it here if you're interested: [LastRenamerToolbarIcon.zip](https://github.com/user-attachments/files/17199235/LastRenamerToolbarIcon.zip)
