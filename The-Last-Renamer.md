@@ -7,9 +7,11 @@ This page primarily serves as the docs for the YAML specification which defines 
 - Stephen Schappler put together a nice little toolbar for The Last Renamer! Download it here if you're interested: [LastRenamerToolbarIcon.zip](https://github.com/user-attachments/files/17199235/LastRenamerToolbarIcon.zip)
 - If something is outdated or confusing, please reach out to me at: aaron.cendan@gmail.com.
 
-# Naming Convention Schemes
+***
 
-This document describes the YAML schema for defining naming conventions, referred to as a **scheme**. 
+# Naming Convention Scheme
+
+This section describes the YAML spec for defining naming conventions, referred to as a **scheme**. 
 
 A few things worth noting before diving into the spec:
 
