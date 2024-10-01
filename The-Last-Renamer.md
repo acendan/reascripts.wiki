@@ -5,9 +5,9 @@ Welcome to The Last Renamer documentation!
 This page primarily serves as the docs for the YAML specification which defines a custom naming scheme. Before diving in, a bit of housekeeping:
 
 - Stephen Schappler put together a nice little toolbar icon for The Last Renamer! Simply unzip it in your REAPER install's `/Data/toolbar_icons` folder, and the icon should show up in Reaper's toolbar icon customization panel. Download it here if you're interested: [LastRenamerToolbarIcon.zip](https://github.com/user-attachments/files/17199235/LastRenamerToolbarIcon.zip)
-- If anything on this page is outdated or confusing, please reach out to me at: aaron.cendan@gmail.com. I want this page to stay as up-to-date and useful as possible.
+- If anything on this page is outdated or confusing, please reach out to me at: aaron.cendan@gmail.com. 
 
-***
+Above all else, I want this page to stay as up-to-date and useful as possible!
 
 # Naming Convention Scheme
 
