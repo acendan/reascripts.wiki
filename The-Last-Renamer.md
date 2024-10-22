@@ -31,6 +31,7 @@ At the root level of your scheme (i.e. at the very top, without indentation), th
 - `find`: An optional **list of characters** to find in the generated name. Requires an accompanying `replace`.
 - `replace`: An optional **character** used to replace the character(s) in the `find` list. Requires an  accompanying `find`.
 - `maxchars`: An optional **integer** for the maximum number of characters allowed in the generated filename.
+- `dupes`: An optional **boolean** to allow for duplicate fields. If true, duplicates are allowed. If false or absent, duplicates aren't permitted.
 - `fields`*: The unique parts of a name that, together, define a scheme.
 
 ## Fields
