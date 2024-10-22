@@ -71,6 +71,7 @@ As mentioned in the nested `fields` definition above, dropdowns are also very po
 In addition to the normal `field` criteria, dropdowns can also have:
 
 - `short`: An array of strings (typically used for shorthand or abbreviations) to replace the selected dropdown with in the resulting filename.
+- `default`: An integer for the one-based index of the value to automatically select on load (if nothing was selected previously). 
 
 ### Integers - Enumeration
 
