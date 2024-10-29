@@ -46,7 +46,9 @@ The `fields` property is a list of field definitions. Each field can have the fo
 - `skip`: If present and set to `true`, then this field will have no impact on the resulting name. This is primarily useful when making nested, interdependent fields (see below).
 - `separator`: If present and set to a string, then this will override the default separator defined at the root level of your scheme.
 - `fields`: A list of nested field definitions or sub-fields. _These can only be used when the parent is a dropdown or a checkbox!_
-- `id`: This is primarily used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. If a nested field uses a string like `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`. If a nested field uses a table of strings, like `id: [Cars, Trucks, Motorcyles]`, then it will show up if the parent dropdown is set to _any_ of the ids listed.
+- `id`: This is used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. 
+    - If a nested field is underneath a dropdown and uses a string like `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`. If a nested field uses a table of strings, like `id: [Cars, Trucks, Motorcyles]`, then it will show up if the parent dropdown is set to _any_ of the ids listed.
+    - If a nested field is underneath a checkbox and uses a boolean like `id: true`, then that field will only show up if the parent checkbox is toggled on! If you want the nested field to appear regardless of the state of its parent checkbox, simply remove the `id` field. 
 
 ## Value
 
