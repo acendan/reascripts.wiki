@@ -45,7 +45,7 @@ The `fields` property is a list of field definitions. Each field can have the fo
 - `required`: If present and set to `true`, then this field is marked as required in the form (with a red asterisk). Fields are not required by default.
 - `skip`: If present and set to `true`, then this field will have no impact on the resulting name. This is primarily useful when making nested, interdependent fields (see below).
 - `separator`: If present and set to a string, then this will override the default separator defined at the root level of your scheme.
-- `fields`: A list of nested field definitions (used for conditional fields). I strongly encourage only using nested fields when the top-level field is a dropdown.
+- `fields`: A list of nested field definitions or sub-fields. _These can only be used when the parent is a dropdown or a checkbox!_
 - `id`: This is primarily used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. If a nested field uses a string like `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`. If a nested field uses a table of strings, like `id: [Cars, Trucks, Motorcyles]`, then it will show up if the parent dropdown is set to _any_ of the ids listed.
 
 ## Value
@@ -73,6 +73,17 @@ In addition to the normal `field` criteria, dropdowns can also have:
 - `short`: An array of strings (typically used for shorthand or abbreviations) to replace the selected dropdown with in the resulting filename.
 - `default`: An integer for the one-based index of the value to automatically select on load (if nothing was selected previously). For example, `default: 2` would select "Computers" from the list above. 
 
+### Boolean - Toggles/Checkboxes
+
+If `value` is a boolean, like `value: true`, then the field will be used for a checkbox.
+
+As mentioned in the nested `fields` definition above, checkboxes are also very powerful when creating interdependent fields. Refer to the example scheme files for reference.
+
+In addition to the normal `field` criteria, toggles can also have:
+
+- `btrue`*: The value to use if the field is true. For example, `btrue: "lp"` could add "lp" to looping sounds.
+- `bfalse`*: The value to use if the field is false. For example, `bfalse: ""` could skip adding anything to non-looping sounds.
+
 ### Integers - Enumeration
 
 If `value` is an integer, like `value: 1`, then the field will be used for enumeration. This means that for each target being processed, the number will increment upwards from the current value. I can't see a reason to start incrementation with something other than 1, but if you really want to start counting from 1000, be my guest.
@@ -81,12 +92,3 @@ In addition to the normal `field` criteria, enumerations can also have:
 
 - `zeroes`: The number of leading zeroes to pad at the start of your enumeration. For example, `zeroes: 1` means the 7th item would have "07" in the name. 
 - `singles`: If present and set to `true`, this enforces adding an enumeration (i.e. "01") to naming targets, even when it is the _only_ thing being processed. By default (or absent), enumeration is skipped on standalone targets.
-
-### Boolean - Toggles/Checkboxes
-
-If `value` is a boolean, like `value: true`, then the field will be used for a toggle/checkbox.
-
-In addition to the normal `field` criteria, toggles can also have:
-
-- `btrue`*: The value to use if the field is true. For example, `btrue: "lp"` could add "lp" to looping sounds.
-- `bfalse`*: The value to use if the field is false. For example, `bfalse: ""` could skip adding anything to non-looping sounds.
