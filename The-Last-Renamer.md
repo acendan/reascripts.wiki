@@ -54,7 +54,7 @@ The `fields` property is a list of field definitions. Each field can have the fo
 
 As mentioned above, the `value` for each field determines the type of input the user will see. 
 
-### String - Text Inputs
+### String - Text Inputs ![image](https://github.com/user-attachments/assets/df65b737-2a4c-48f1-a3b2-6b15b309b9b6)
 
 If `value` is a string, like `value: "Hello World"`, then the field will be presented as a text input box.
 
@@ -64,7 +64,7 @@ In addition to the normal `field` criteria, text inputs can also have:
 
 - `hint`: A greyed-out placeholder string used when this field has been cleared out.
 
-### Array of Strings - Dropdowns
+### Array of Strings - Dropdowns ![image](https://github.com/user-attachments/assets/fe60a9fa-1e00-4c87-8959-a34883b60675)
 
 If `value` is an array of strings, like `value: [Phones, Computers, Cameras]`, then the field will be presented as a dropdown. 
 
@@ -75,7 +75,7 @@ In addition to the normal `field` criteria, dropdowns can also have:
 - `short`: An array of strings (typically used for shorthand or abbreviations) to replace the selected dropdown with in the resulting filename.
 - `default`: An integer for the one-based index of the value to automatically select on load (if nothing was selected previously). For example, `default: 2` would select "Computers" from the list above. 
 
-### Boolean - Toggles/Checkboxes
+### Boolean - Toggles/Checkboxes ![image](https://github.com/user-attachments/assets/bee9a8c0-b581-427e-a675-be9e92dbd3c3)
 
 If `value` is a boolean, like `value: true`, then the field will be used for a checkbox.
 
@@ -86,7 +86,7 @@ In addition to the normal `field` criteria, toggles can also have:
 - `btrue`*: The value to use if the field is true. For example, `btrue: "lp"` could add "lp" to looping sounds.
 - `bfalse`*: The value to use if the field is false. For example, `bfalse: ""` could skip adding anything to non-looping sounds.
 
-### Integers - Enumeration
+### Integers - Enumeration ![image](https://github.com/user-attachments/assets/c674ac2c-6a39-495e-8220-3b6036a89b2a)
 
 If `value` is an integer, like `value: 1`, then the field will be used for enumeration. This means that for each target being processed, the number will increment upwards from the current value. I can't see a reason to start incrementation with something other than 1, but if you really want to start counting from 1000, be my guest.
 
