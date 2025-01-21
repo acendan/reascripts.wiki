@@ -16,8 +16,9 @@ This section describes the YAML spec for defining naming conventions, referred t
 A few things worth noting before diving into the spec:
 
 - Required fields are denoted with an asterisk (*). 
-- When making or modifying a scheme, I encourage using the "Validate Scheme" button in the Settings tab of The Last Renamer to ensure it can be loaded properly.
-- The parser is kind of picky about comments. If you add comments to your YAML file, I encourage only using in-line comments at the end of a line. Avoid placing comments on their own new line if possible. I also recommend avoiding all special characters inside of your comment. `# a useful comment`
+- When making or modifying a scheme, I encourage using the "Validate Scheme" button in the Settings tab of The Last Renamer to ensure it can be loaded properly. The error messages provided by the 3rd party YAML parsing library are relatively vague, so I recommended clicking "Validate Scheme" as early and often as possible to more easily catch problems.
+- If you add comments to your YAML file, only use in-line comments at the end of a line. Avoid placing comments on their own new line if possible. I also recommend avoiding all special characters inside of your comment. `# a useful comment`
+- While single-word strings don't _need_ to be wrapped in double quotes, if you have any spaces in your strings (particularly in arrays), please encapsulate them like this: `[Thing, "Another Thing"]`
 
 If you have never worked with YAML before, [I strongly recommend watching this video](https://www.youtube.com/watch?v=BEki_rsWu4E) for a brief rundown on the terminology and general usage before diving in!
 
@@ -39,7 +40,7 @@ At the root level of your scheme (i.e. at the very top, without indentation), th
 The `fields` property is a list of field definitions. Each field can have the following properties:
 
 - `field`*: The name of the field.
-- `value`*: The type of data used for `value` defines the `type` of input, whether that's a dropdown, text input, checkbox, or enumeration. See "Value" section below for more information.
+- `value`*: The type of data used for `value` defines the `type` of input, whether that's a dropdown, text input, checkbox, or enumeration. The following documentation sections describe all possible `value` types. 
 - `help`: A description of the field, which will be used for the "(?)" icon next to the field, if present.
 - `capitalization`: Optional capitalization for this field. Can be either: "UPPER", "lower", "Title", or absent to skip capitalization.
 - `required`: If present and set to `true`, then this field is marked as required in the form (with a red asterisk). Fields are not required by default.
@@ -66,7 +67,7 @@ In addition to the normal `field` criteria, text inputs can also have:
 
 ![image](https://github.com/user-attachments/assets/f33a2722-1add-4494-903d-dd0fc6cdb560)
 
-If `value` is an array of strings, like `value: [Phones, Computers, Cameras]`, then the field will be presented as a dropdown. 
+If `value` is an array of strings, like `value: [Phones, "Personal Computers", Cameras]`, then the field will be presented as a dropdown. 
 
 As mentioned in the nested `fields` definition above, dropdowns are also very powerful when creating interdependent fields. Refer to the example scheme files for reference.
 
@@ -74,6 +75,8 @@ In addition to the normal `field` criteria, dropdowns can also have:
 
 - `short`: An array of strings (typically used for shorthand or abbreviations) to replace the selected dropdown with in the resulting filename.
 - `default`: An integer for the one-based index of the value to automatically select on load (if nothing was selected previously). For example, `default: 2` would select "Computers" from the list above. 
+
+Side note: some code formatters like to append a trailing comma to the last element in a list. Please disable this setting in your formatter of choice or remove the additional commas by hand. If present, the parser will likely complain with something like: `ParseError: unexpected token ']'`
 
 ## Boolean - Toggles/Checkboxes 
 
