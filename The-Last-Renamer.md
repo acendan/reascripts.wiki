@@ -42,7 +42,7 @@ The `fields` property is a list of field definitions. Each field can have the fo
 - `field`*: The name of the field.
 - `value`*: The type of data used for `value` defines the `type` of input, whether that's a dropdown, text input, checkbox, or enumeration. The following documentation sections describe all possible `value` types. 
 - `help`: A description of the field, which will be used for the "(?)" icon next to the field, if present.
-- `capitalization`: Optional capitalization for this field. Can be either: "UPPER", "lower", "Title", or absent to skip capitalization.
+- `capitalization`: Optional capitalization for this field. Can be either: "UPPER", "lower", "Title", "Pascal" (PascalCase is like Title Case without spaces) or absent to skip automatic capitalization.
 - `required`: If present and set to `true`, then this field is marked as required in the form (with a red asterisk). Fields are not required by default.
 - `skip`: If present and set to `true`, then this field will have no impact on the resulting name. This is primarily useful when making nested, interdependent fields (see below).
 - `separator`: If present and set to a string, then this will override the default separator defined at the root level of your scheme.
