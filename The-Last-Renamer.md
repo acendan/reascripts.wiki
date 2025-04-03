@@ -101,3 +101,15 @@ In addition to the normal `field` criteria, enumerations can also have:
 
 - `zeroes`: The number of leading zeroes to pad at the start of your enumeration. For example, `zeroes: 1` means the 7th item would have "07" in the name. 
 - `singles`: If present and set to `true`, this enforces adding an enumeration (i.e. "01") to naming targets, even when it is the _only_ thing being processed. By default (or absent), enumeration is skipped on standalone targets.
+
+# VS Code Schema
+
+![image](https://github.com/user-attachments/assets/e3466073-e492-4d9a-b7b0-2fb6fb75e625)
+
+Special thanks to Xan @ Avalanche Studios for putting together the JSON Schema for VS Code! To install and use it for syntax highlighting and YAML validation:
+
+1. In VS Code, go to File > Preferences > Settings
+2. Search for `Yaml: Schemas` then click the `Edit in settings.json` hyperlink
+3. In the newly created "yaml.schemas" field, add the path to the JSON schema file included with this repository, followed by the wildcard phrase to match with `*yaml` files. It should look something like: `"C:\\REAPER\\reascripts\\Various\\VSCode\\last_renamer_schema.json": "*.yaml"`. That file path will depend on your OS and wherever you install scripts via ReaPack.
+
+If all worked out, then after saving the Settings file you can open one of your YAML scheme files and, in the lower right of VS Code, you should see "The Last Renamer YAML Syntax Schema"! 
