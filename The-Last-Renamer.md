@@ -106,7 +106,7 @@ In addition to the normal `field` criteria, enumerations can also have:
 
 ![image](https://github.com/user-attachments/assets/e3466073-e492-4d9a-b7b0-2fb6fb75e625)
 
-Special thanks to Xan @ Avalanche Studios for putting together the JSON Schema for VS Code! To install and use it for syntax highlighting and YAML validation:
+Special thanks to Xan Williams for putting together the JSON Schema for VS Code! To install and use it for syntax highlighting and YAML validation:
 
 1. In VS Code, go to File > Preferences > Settings
 2. Search for `Yaml: Schemas` then click the `Edit in settings.json` hyperlink
