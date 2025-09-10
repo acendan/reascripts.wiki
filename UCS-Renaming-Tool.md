@@ -9,7 +9,7 @@ Before using the UCS Renaming Tool, you will need the following to be installed:
 3. [ReaPack](https://reapack.com/user-guide) - A "package manager", used to install and keep third party scripts (like the UCS Renaming Tool) up to date.
 4. A modern web browser: Chrome, FireFox, Brave, Arc, etc. I hesitate to say Edge or Safari, but they're probably _okay_.
 
-## ReaPack Settings
+## ReaPack
 
 1. After installing ReaPack, import my scripts by going to **Extensions > ReaPack > Import Repositories...** and pasting the following URL in its entirety in the dialog box that pops up. Then click OK.
 
@@ -23,4 +23,20 @@ If you do **not** see the little "i" in the column, please select all of the row
 
 3. In the future, when you want to get the latest version of The UCS Renaming Tool, simply click **Extensions > ReaPack > Synchronize Packages...**
 
+## REAPER Web Interface Settings
 
+The UCS Renaming Tool is a **web interface**, which means it runs inside of your web browser unlike most other scripts you're likely familiar with using. 
+
+1. Open the REAPER preferences/settings panel, available in the Options section of the main toolbar. Scroll to the bottom of the list on the left and select Control/OSC/Web. Then add a new Web Browser Interface to the list with the following settings.
+
+* Run web server on port: `8080`. This is the default, but you may have something else being hosted there. If that's the case, use 8081, 8082, etc until you find a number that's available and makes you happy.
+* Default interface: `acendan_UCS Renaming Tool.html`
+* Use rc.reaper.fm ID: `ucs`. After clicking the **Apply Settings** button at the bottom, this will give you a handy Access URL that you can use to open the tool in your web browser. Copy this URL to your clipboard.
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/86682d61-5a11-4981-a837-79714ccda670" />
+
+2. Click "OK" to close the interface settings and REAPER preferences panel. Paste the Access URL you copied in Step 1 above (you did copy that URL, right?) into your web browser of choice. If all worked out, you should see something like this:
+
+<img height="100" alt="image" src="https://github.com/user-attachments/assets/1897be00-a757-41d8-a18e-2f45dda7771f" />
+
+As instructed, feel free to bookmark this page for easy access going forwards!
