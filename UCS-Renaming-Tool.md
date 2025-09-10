@@ -35,11 +35,11 @@ The UCS Renaming Tool is a **web interface**, which means it runs inside of your
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/86682d61-5a11-4981-a837-79714ccda670" />
 
-2. Click "OK" to close the interface settings and REAPER preferences panel. Paste the Access URL you copied in Step 1 above (you did copy that URL, right?) into your web browser of choice. If all worked out, you should see something like this:
+2. Click "OK" to close the interface settings and REAPER preferences panel. Paste the Access URL you copied in Step 1 above (you did copy that URL, right?) into your web browser of choice. If all worked out, feel free to bookmark this page for easy access going forwards!
 
 <img height="100" alt="image" src="https://github.com/user-attachments/assets/1897be00-a757-41d8-a18e-2f45dda7771f" />
 
-As instructed, feel free to bookmark this page for easy access going forwards! Once you click the link, you should be ready to start using the UCS Renaming Tool.
+3. Once you click the link on the page above, you should be ready to start using the UCS Renaming Tool.
 
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/f4662e53-4988-46c0-9504-92d096d42734" />
 
