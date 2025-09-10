@@ -1,3 +1,5 @@
+<img width="656" height="51" alt="image" src="https://github.com/user-attachments/assets/ac972405-3418-40ed-bba1-804561997d37" />
+
 # Setup
 
 ## Prerequisites
