@@ -40,3 +40,15 @@ The UCS Renaming Tool is a **web interface**, which means it runs inside of your
 <img height="100" alt="image" src="https://github.com/user-attachments/assets/1897be00-a757-41d8-a18e-2f45dda7771f" />
 
 As instructed, feel free to bookmark this page for easy access going forwards!
+
+## Troubleshooting
+
+Setup Troubleshooting
+
+1. Are you getting an error message requiring that you install the **JS_ReaScript API** but are unable to find it in ReaPack? Try going to Extensions > ReaPack > Import Repositories… and pasting this link directly into the dialog box that appears! 
+
+`https://raw.githubusercontent.com/ReaTeam/Extensions/master/index.xml` 
+
+2. If you can access the tool in your web browser, but nothing changes when you press Submit, then go to Extensions > ReaPack > Browse Packages and type in “UCS Renaming Tool”. Make sure the row with the type **Script** is installed, not just the Web Interface. If you do not have it installed, then right click, select Install, and click OK. 
+
+3. If you run into any other notable issues, the first thing I recommend trying is syncing latest in ReaPack. To do so, go to **Extensions > ReaPack > Synchronize Packages**. If that doesn’t fix it, then please reach out to me!
