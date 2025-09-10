@@ -43,8 +43,6 @@ As instructed, feel free to bookmark this page for easy access going forwards!
 
 ## Troubleshooting
 
-Setup Troubleshooting
-
 1. Are you getting an error message requiring that you install the **JS_ReaScript API** but are unable to find it in ReaPack? Try going to Extensions > ReaPack > Import Repositories… and pasting this link directly into the dialog box that appears! 
 
 `https://raw.githubusercontent.com/ReaTeam/Extensions/master/index.xml` 
