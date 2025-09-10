@@ -1,5 +1,3 @@
-<img width="656" height="51" alt="image" src="https://github.com/user-attachments/assets/ac972405-3418-40ed-bba1-804561997d37" />
-
 # Setup
 
 ## Prerequisites
@@ -41,7 +39,9 @@ The UCS Renaming Tool is a **web interface**, which means it runs inside of your
 
 <img height="100" alt="image" src="https://github.com/user-attachments/assets/1897be00-a757-41d8-a18e-2f45dda7771f" />
 
-As instructed, feel free to bookmark this page for easy access going forwards!
+As instructed, feel free to bookmark this page for easy access going forwards! Once you click the link, you should be ready to start using the UCS Renaming Tool.
+
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/f4662e53-4988-46c0-9504-92d096d42734" />
 
 ## Troubleshooting
 
