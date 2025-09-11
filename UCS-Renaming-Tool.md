@@ -33,7 +33,7 @@ The UCS Renaming Tool is a **web interface**, which means it runs inside of your
 * Default interface: `acendan_UCS Renaming Tool.html`
 * Use rc.reaper.fm ID: `ucs`. After clicking the **Apply Settings** button at the bottom, this will give you a handy Access URL that you can use to open the tool in your web browser. Copy this URL to your clipboard.
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/86682d61-5a11-4981-a837-79714ccda670" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/86682d61-5a11-4981-a837-79714ccda670" />
 
 2. Click "OK" to close the interface settings and REAPER preferences panel. Paste the Access URL you copied in Step 1 above (you did copy that URL, right?) into your web browser of choice. If all worked out, feel free to bookmark this page for easy access going forwards!
 
@@ -42,6 +42,19 @@ The UCS Renaming Tool is a **web interface**, which means it runs inside of your
 3. Once you click the link on the page above, you should be ready to start using the UCS Renaming Tool.
 
 <img height="250" alt="image" src="https://github.com/user-attachments/assets/f4662e53-4988-46c0-9504-92d096d42734" />
+
+## Toolbar Icon
+
+If you would like to set up the UCS logo as a toolbar icon: 
+
+1. Options > Show REAPER resource path in explorer/finder
+2. Navigate to: `reaper_www_root\ucs_libraries\` and copy the file `ucs_toolbar_icon_black.png`
+3. Then go back to the root of your resources folder and navigate to `Data\toolbar_icons`
+4. Paste the copied icon file. 
+
+It should now appear in the Set Icon menu when customizing toolbars in Reaper.
+
+<img height="360" alt="image" src="https://github.com/user-attachments/assets/584e32d1-0122-46df-95b7-18a376dbabac" />
 
 ## Troubleshooting
 
