@@ -33,6 +33,7 @@ At the root level of your scheme (i.e. at the very top, without indentation), th
 - `replace`: An optional **character** used to replace the character(s) in the `find` list. Requires an  accompanying `find`.
 - `maxchars`: An optional **integer** for the maximum number of characters allowed in the generated filename.
 - `dupes`: An optional **boolean** to allow for the same value in multiple fields. If `true`, duplicates are allowed. If `false` or absent, duplicates are not permitted.
+- `$helloWorld`, `$customThing`, `$blahBlahBlah`: **(v2.30+)** Before defining your fields below, you can set up custom wildcards here! These are particularly useful when you have long lists that are copy-pasted throughout your scheme. Think of it like an automatic find-and-replace.
 - `fields`*: The unique parts of a name that, together, define a scheme.
 
 ## Fields
