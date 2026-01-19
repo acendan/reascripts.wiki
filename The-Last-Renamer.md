@@ -29,7 +29,7 @@ At the root level of your scheme (i.e. at the very top, without indentation), th
 - `title`*: The title of the naming convention.
 - `separator`*: The **character** used to separate fields of the name.
 - `illegal`: An optional **list of characters** that are not allowed in the name. If absent, a basic list of illegal characters is used.
-- `find`: An optional **list of characters** to find in the generated name. Requires an accompanying `replace`. Pro tip: you can use Lua patterns like `"%s+"`, which matches multiple consecutive spaces.
+- `find`: An optional **list of characters** to find in the generated name. Requires an accompanying `replace`. Pro tip: you can use [Lua patterns](https://www.lua.org/pil/20.2.html) like `"%s+"`, which matches multiple consecutive spaces.
 - `replace`: An optional **character** used to replace the character(s) in the `find` list. Requires an  accompanying `find`.
 - `maxchars`: An optional **integer** for the maximum number of characters allowed in the generated filename.
 - `dupes`: An optional **boolean** to allow for the same value in multiple fields. If `true`, duplicates are allowed. If `false` or absent, duplicates are not permitted.
