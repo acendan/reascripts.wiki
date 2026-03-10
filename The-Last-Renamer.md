@@ -33,6 +33,7 @@ At the root level of your scheme (i.e. at the very top, without indentation), th
 - `replace`: An optional **character** used to replace the character(s) in the `find` list. Requires an  accompanying `find`.
 - `maxchars`: An optional **integer** for the maximum number of characters allowed in the generated filename.
 - `dupes`: An optional **boolean** to allow for the same value in multiple fields. If `true`, duplicates are allowed. If `false` or absent, duplicates are not permitted.
+- `notesmode`: An optional **string** to enable the display of notes at the bottom of the form. If set to "All", then all fields in your scheme that have a `note` property will be listed in the notes section. If set to "Last", then only the last field's note will be displayed (overwriting the ones above it in the form). This feature can be useful for displaying things like loudness targets or suggested render directory for a particular category of sound.
 - `$helloWorld`, `$customThing`, `$blahBlahBlah`: **(v2.30+)** Before defining your fields below, you can set up custom wildcards here! These are particularly useful when you have long lists that are copy-pasted throughout your scheme. Think of it like an automatic find-and-replace; refer to example scheme for demo.
 - `fields`*: The unique parts of a name that, together, define a scheme.
 
@@ -47,6 +48,7 @@ The `fields` property is a list of field definitions. Each field can have the fo
 - `required`: If present and set to `true`, then this field is marked as required in the form (with a red asterisk). Fields are not required by default.
 - `skip`: If present and set to `true`, then this field will have no impact on the resulting name. This is primarily useful when making nested, interdependent fields (see below).
 - `separator`: If present and set to a string, then this will override the default separator defined at the root level of your scheme.
+- `note`: If present and set to a string, then this will show a note at the bottom of the renaming form based on the global `notesmode` property above. 
 - `fields`: A list of nested field definitions or sub-fields. _These can only be used when the parent is a dropdown or a checkbox!_
 - `id`: This is used in nested fields as a mechanism of ensuring this field only shows up if its parent is set to a specific value. 
     - If a nested field is underneath a dropdown and uses a string like `id: Animals`, then that field will only show up if the parent dropdown that contains it is set to `Animals`. If a nested field uses a table of strings, like `id: [Cars, Trucks, Motorcyles]`, then it will show up if the parent dropdown is set to _any_ of the ids listed.
